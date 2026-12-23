@@ -123,3 +123,6 @@ TEK222 restore TEK222 {('OK', 'URL1_ALIVE_LEFT'): 1} parent_dead_removed 0 unhan
 LOP241 restore LOP241 {('OK', 'SET'): 12} parent_dead_removed 11 unhandled [] restore_secs=32 end 2026-12-23T00:06:27Z
 LOP272 restore LOP272 {('OK', 'SET'): 12} parent_dead_removed 11 unhandled [] restore_secs=25 end 2026-12-23T00:06:52Z
 LOP273 restore LOP273 {('OK', 'SET'): 12} parent_dead_removed 11 unhandled [] restore_secs=26 end 2026-12-23T00:07:18Z
+STY325 restore STY325 {('OK', 'SET'): 12} parent_dead_removed 11 unhandled [] restore_secs=27 end 2026-12-23T07:31:44Z
+ONE325 restore ONE325 {('OK', 'SET'): 2} parent_dead_removed 11 unhandled ['ONE325BKL', 'ONE325BKS', 'ONE325PGL', 'ONE325PGS', 'ONE325GDL', 'ONE325GDS', 'ONE325LGL', 'ONE325LGS', 'ONE325MKL', 'ONE325MKS'] restore_secs=9 end 2026-12-23T07:31:53Z
+DEC081 restore DEC081 {('OK', 'URL1_ALIVE_LEFT'): 2} parent_dead_removed 0 unhandled ['DEC081BKS', 'DEC081GDL', 'DEC081GDS', 'DEC081L', 'DEC081PGL', 'DEC081PGS', 'DEC081LGL', 'DEC081LGS', 'DEC081MKL', 'DEC081MKS'] restore_secs=4 end 2026-12-23T07:31:57Z
