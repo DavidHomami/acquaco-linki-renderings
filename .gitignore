@@ -1,0 +1,16 @@
+# Whitelist: only code, notes and logs are saved. Everything else stays local.
+/aws/
+/linki/*
+!/linki/*.py
+!/linki/*.js
+!/linki/*.gql
+!/linki/timing.log
+!/linki/restore_*.out
+!/linki/swap_*.out
+!/linki/folders.txt
+!/linki/todo_*.txt
+# never commit
+.ca_tok
+.env
+*.env
+__pycache__/
