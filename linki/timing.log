@@ -136,3 +136,4 @@ TEK202 restore TEK202 {('OK', 'URL1_ALIVE_LEFT'): 1} parent_dead_removed 0 unhan
 TOK070 restore TOK070 {('OK', 'URL1_ALIVE_LEFT'): 1} parent_dead_removed 0 unhandled ['TOK070BKL', 'TOK070BKS', 'TOK070GDL',  restore_secs=2 end 2026-12-24T05:40:09Z
 PUR112 restore PUR112 {('OK', 'URL1_ALIVE_LEFT'): 1} parent_dead_removed 0 unhandled ['PUR112BKL', 'PUR112BKS', 'PUR112GDL',  restore_secs=3 end 2026-12-24T05:40:12Z
 RND002 restore RND002 {('OK', 'SET'): 1} parent_dead_removed 10 unhandled ['RND002BKL', 'RND002BKS', 'RND002GDL', 'RND002GDS' restore_secs=5 end 2026-12-24T05:40:17Z
+IOI102 restore IOI102 {('OK', 'SET'): 60} parent_dead_removed 0 unhandled [] restore_secs=145 end 2026-12-24T05:46:09Z
