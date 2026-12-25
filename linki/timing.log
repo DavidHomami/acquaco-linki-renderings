@@ -138,3 +138,14 @@ PUR112 restore PUR112 {('OK', 'URL1_ALIVE_LEFT'): 1} parent_dead_removed 0 unhan
 RND002 restore RND002 {('OK', 'SET'): 1} parent_dead_removed 10 unhandled ['RND002BKL', 'RND002BKS', 'RND002GDL', 'RND002GDS' restore_secs=5 end 2026-12-24T05:40:17Z
 IOI102 restore IOI102 {('OK', 'SET'): 60} parent_dead_removed 0 unhandled [] restore_secs=145 end 2026-12-24T05:46:09Z
 DEC452 decision 2026-12-24T05:51:23Z: David says leave as is (12 live finishes verified correct)
+PUP001 restore PUP001 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=22 end 2026-12-25T22:48:43Z
+PUP291 restore PUP291 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=22 end 2026-12-25T22:49:05Z
+PUP292 restore PUP292 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=22 end 2026-12-25T22:49:27Z
+PUP293 restore PUP293 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=22 end 2026-12-25T22:49:49Z
+PUP316 restore PUP316 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=21 end 2026-12-25T22:50:10Z
+PUP317 restore PUP317 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=19 end 2026-12-25T22:50:29Z
+QTT270 restore QTT270 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=21 end 2026-12-25T22:50:50Z
+QTT271 restore QTT271 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=20 end 2026-12-25T22:51:10Z
+QTT272 restore QTT272 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=21 end 2026-12-25T22:51:31Z
+QTT273 restore QTT273 {('OK', 'URL1_ALIVE_LEFT'): 12} parent_dead_removed 0 unhandled [] restore_secs=19 end 2026-12-25T22:51:50Z
+INS020 restore INS020 {('OK', 'URL1_ALIVE_LEFT'): 22} parent_dead_removed 0 unhandled [] restore_secs=35 end 2026-12-25T22:52:25Z
