@@ -155,3 +155,7 @@ INS056 restore INS056 {('OK', 'URL1_ALIVE_LEFT'): 22} parent_dead_removed 0 unha
 INS106 restore INS106 {('OK', 'URL1_ALIVE_LEFT'): 22} parent_dead_removed 0 unhandled [] restore_secs=38 end 2026-12-25T22:54:52Z
 INS108 restore INS108 {('OK', 'URL1_ALIVE_LEFT'): 22} parent_dead_removed 0 unhandled [] restore_secs=34 end 2026-12-25T22:55:26Z
 INS241 restore INS241 {('OK', 'URL1_ALIVE_LEFT'): 22} parent_dead_removed 0 unhandled [] restore_secs=34 end 2026-12-25T22:56:00Z
+2026-12-27T20:54:37Z PUP270 published via env key
+2026-12-27T20:54:57Z PUP271 published via env key
+2026-12-27T20:55:16Z DEC082 published via env key
+2026-12-27T20:55:19Z TEK220 published via env key
