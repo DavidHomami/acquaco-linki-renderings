@@ -46,9 +46,9 @@ for s in SK:
     else:
         call(f"Images(ProductID={k['ID']},PlacementName='ITEMIMAGEURL1')",'PUT',{'Url':url})
         _,d=call(f"Products({k['ID']})/Images"); res='SET' if any(i['PlacementName']=='ITEMIMAGEURL1' and i['Url']==url for i in d['value']) else 'READBACK_FAIL'
-    dl=dead_cleanup(k['ID'],url) if res in('SET','ALREADY') else 0
+    dl=dead_cleanup(k['ID'],url) if res in('SET','ALREADY') and not os.environ.get('NO_CLEANUP') else 0
     log.append((s,st,res,{'old':u1,'dead_removed':dl}))
-pd=dead_cleanup(par['ID'],None)
+pd=0 if os.environ.get('NO_CLEANUP') else dead_cleanup(par['ID'],None)
 log.append((M,'PARENT_DEAD_REMOVED',pd))
 missing=[s for s in kids if s not in SK]
 log.append((M,'KIDS_NOT_IN_APPROVED',missing))
